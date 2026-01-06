@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Selected Image</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="center fade">
+
+<div class="card">
+  <h2>Your Selected Image</h2>
+
+  <img id="finalImage" class="carousel-img">
+
+  <button onclick="goLogin()">Back to Login</button>
+</div>
+
+<script>
+  const img = localStorage.getItem("selectedImage");
+  document.getElementById("finalImage").src = img;
+
+  function goLogin() {
+    localStorage.clear();
+    window.location.href = "login.html";
+  }
+</script>
+
+</body>
+</html>
